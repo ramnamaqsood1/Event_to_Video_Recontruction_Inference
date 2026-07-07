@@ -1,0 +1,11 @@
+torch>=1.10
+numpy
+opencv-python
+pandas
+scikit-image
+lpips
+einops
+PyWavelets
+matplotlib
+Pillow
+GPUtil
