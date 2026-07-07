@@ -103,3 +103,10 @@ If `--checkpoint` is **not specified**, the code will automatically use the defa
 - Download the pretrained checkpoints from the OneDrive link and place them in the `checkpoints/` directory before running inference.
 - If a checkpoint is not explicitly provided, the default checkpoint for the selected method will be used (if available in the `checkpoints/` folder).
 - Supported reconstruction methods depend on the implementations included in this repository.
+---
+
+## Contact
+
+If you encounter any issues while setting up the repository or running the inference code, or if you have any questions, please feel free to contact:
+
+📧 **ramna_maqsood@iscte-iul.pt**
